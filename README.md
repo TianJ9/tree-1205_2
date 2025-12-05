@@ -1,0 +1,51 @@
+# Grand Luxury Interactive Christmas Tree
+
+一个精美的交互式 3D 圣诞树，支持手势控制和照片展示。
+
+## 功能特性
+
+- 🎄 精美的 3D 圣诞树场景
+- 📸 支持从 `public/photos` 文件夹加载预定义照片
+- ✋ 手势控制（张开手/握拳切换模式）
+- 🔍 手势缩放功能（手指展开放大，合拢缩小）
+- 🎨 华丽的视觉效果和动画
+
+## 本地开发
+
+```bash
+# 安装依赖
+npm install
+
+# 启动开发服务器
+npm run dev
+
+# 构建生产版本
+npm run build
+```
+
+## 照片设置
+
+将你的照片放在 `public/photos/` 目录中，命名为：
+- `1.jpg`
+- `2.jpg`
+- `3.jpg`
+- ...
+- `32.jpg`（最多支持 32 张）
+
+## 部署到 GitHub Pages
+
+详细部署说明请查看 [DEPLOY.md](./DEPLOY.md)
+
+快速步骤：
+1. 将代码推送到 GitHub 仓库
+2. 在仓库 Settings > Pages 中启用 GitHub Actions
+3. 等待自动部署完成
+4. 访问 `https://你的用户名.github.io/你的仓库名/`
+
+## 技术栈
+
+- React 19
+- Three.js
+- React Three Fiber
+- MediaPipe (手势识别)
+- Vite
